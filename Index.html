@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Neon Drift X</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#0a0a0a;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    header{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+      text-align:center;
+      background:linear-gradient(
+        rgba(0,0,0,0.7),
+        rgba(0,0,0,0.9)
+      ),
+      url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1600') center/cover;
+    }
+
+    h1{
+      font-size:5rem;
+      color:#00ffff;
+      text-shadow:0 0 20px cyan;
+      margin-bottom:20px;
+    }
+
+    p{
+      font-size:1.3rem;
+      width:80%;
+      max-width:700px;
+      line-height:1.7;
+      color:#ddd;
+    }
+
+    .btn{
+      margin-top:30px;
+      padding:15px 35px;
+      border:none;
+      border-radius:50px;
+      background:#00ffff;
+      color:black;
+      font-size:1rem;
+      cursor:pointer;
+      transition:0.3s;
+      font-weight:bold;
+    }
+
+    .btn:hover{
+      transform:scale(1.1);
+      box-shadow:0 0 20px cyan;
+    }
+
+    section{
+      padding:80px 10%;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+      margin-top:40px;
+    }
+
+    .card{
+      background:#111;
+      padding:25px;
+      border-radius:20px;
+      transition:0.3s;
+      border:1px solid #222;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 20px rgba(0,255,255,0.4);
+    }
+
+    .card h2{
+      color:#00ffff;
+      margin-bottom:15px;
+    }
+
+    footer{
+      text-align:center;
+      padding:30px;
+      background:#050505;
+      color:#888;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>NEON DRIFT X</h1>
+
+    <p>
+      A futuristic 3D racing experience with drifting,
+      nitro boosts, cyberpunk cities, and insane speed.
+      Built for Gen-Z gamers and racing lovers.
+    </p>
+
+    <button class="btn">Play Now</button>
+  </header>
+
+  <section>
+    <h1 style="font-size:3rem;">Game Features</h1>
+
+    <div class="cards">
+
+      <div class="card">
+        <h2>🚗 Realistic Cars</h2>
+        <p>
+          Hypercars with realistic drift physics and
+          customizable neon effects.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>🌃 Open World</h2>
+        <p>
+          Explore massive cyberpunk cities with ramps,
+          shortcuts, and live traffic.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>🔥 Nitro System</h2>
+        <p>
+          Activate insane speed boosts with cinematic
+          motion blur effects.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>🎮 Multiplayer</h2>
+        <p>
+          Race against players globally and dominate
+          ranked leaderboards.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Neon Drift X | Built for the next generation
+  </footer>
+
+</body>
+</html>
